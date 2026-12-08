@@ -10,7 +10,7 @@
 | **Production effort** | 60–90 founder-hours **+ a licensed co-author** **[A]** |
 | **Status** | Not scheduled. Highest revenue potential per sale, highest liability, no founder standing |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -206,4 +206,4 @@ That captures a meaningful share of the demand with none of the liability, and i
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [07 — Global Role-Specific Playbooks](07-global-role-specific-ai-playbooks.md) · [03 — India Edition](03-ai-playbooks-indian-professions.md)*
+*Related: [Playbook README](README.md · [07 — Global Role-Specific Playbooks](07-global-role-specific-ai-playbooks.md) · [03 — India Edition](03-ai-playbooks-indian-professions.md)*

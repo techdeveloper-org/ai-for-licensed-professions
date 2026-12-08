@@ -1,6 +1,8 @@
-# 08 — AI for Licensed Professions (The Compliance Angle)
+# AI for Licensed Professions
 
-> One product repo in the [AI Knowledge Products India](https://github.com/techdeveloper-org/AI-Ebooks-India) portfolio.
+A compliance-safe AI workflow for lawyers, doctors and accountants, built so the licence is never at risk.
+
+## Status
 
 | | |
 |---|---|
@@ -10,21 +12,41 @@
 | **Price** | $9.99 Kindle · **$37–$97 direct** |
 | **Status** | Not scheduled. Highest revenue potential per sale, highest liability, no founder standing |
 
-## What this repo contains
+## The problem
+
+A compliance-safe AI workflow for lawyers, doctors and accountants, built so the licence is never at risk.
+
+The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
+
+## What we are building
+
+A tool-assessment matrix and workflow pack co-authored with a licensed practitioner, sold at $37–97 direct.
+
+## Repo layout
 
 | Path | Purpose |
 |---|---|
-| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook: problem, buyer, AI solution, scope, economics, moat, go-to-market, risks, validation gates, build plan |
-| `research/` | Source corpus, competitor notes, interview transcripts, search-volume data |
+| [`PLAYBOOK.md`](PLAYBOOK.md) | Full product playbook and validation gates |
+| `research/` | Source corpus, competitor notes, interviews, search data |
 | `drafts/` | Manuscript and chapter drafts |
 | `assets/` | Covers, sales copy, screenshots, pricing sheets |
 
 ## Next action
 
-Do not build until the Phase-0 demand gate in the playbook is closed. Restart validation before writing anything.
+Watch. Credibility gate: do not build without a licensed co-author and a jurisdiction-specific review.
+
+## Evidence legend
+
+- **[S]** sourced — named primary or reputable secondary source
+- **[D]** directional — vendor blog, aggregator, forum signal
+- **[A]** assumption — our own planning figure
 
 ## Working rules
 
 1. Every checkable claim gets a source line and a checked-on date.
 2. No production starts until the demand gate passes: 100+ emails in 14 days from a free artefact, organic only.
 3. Do not ship a title without a direct-sale companion.
+
+## License
+
+All rights reserved. This is a business playbook, not an open-source release.
