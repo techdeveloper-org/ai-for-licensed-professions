@@ -14,7 +14,7 @@ A compliance-safe AI workflow for lawyers, doctors and accountants, built so the
 
 ## The problem
 
-A compliance-safe AI workflow for lawyers, doctors and accountants, built so the licence is never at risk.
+Licensed professionals have the highest willingness to pay and the highest cost of a wrong answer. Most AI content ignores the licence boundary entirely, which makes it unusable inside a practice.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
